@@ -10,3 +10,4 @@ OEIS entries use the full sequence ID, including leading zeros. Erdős problems 
 
 - [A067599](A067599/) · Does the decimal encoding of a prime factorization have a fixed point? · [中文复盘](A067599/README.md#题目与已有工作) · [Lean audit](A067599/archive/Audit.lean)
 - [A245211](A245211/) · Is 21 the only fixed point of this weighted divisor sum? · [English notes](A245211/EXPLORATION.md) · [中文复盘](A245211/复盘.md)
+- [Erdős 686 · Ratio 4](erdos/686/ratio-4/) · Can two disjoint blocks of consecutive positive integers of equal length have product ratio 4? · [中文复盘](erdos/686/ratio-4/REVIEW.zh.md) · [Checks](erdos/686/ratio-4/CHECKS.md)
