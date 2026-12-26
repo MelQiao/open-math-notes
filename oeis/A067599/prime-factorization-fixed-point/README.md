@@ -99,7 +99,7 @@ $$
 
 [原核验记录](archive/verification.txt)使用 Lean 4.33.1 和 [Formal Conjectures 的固定版本](https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/OEIS/67599.lean)。它记录了分批编译、重放 556 个本地模块和检查 637 条本地声明的公理依赖。[Audit.lean](archive/Audit.lean)另列上游原题，后者仍含 `sorryAx`。这些检查不覆盖全部 Markdown 论证、外部程序和预印本。
 
-在仓库的 `A067599/` 目录下可运行以下命令。第三条需要 Python 3.11 和 `gmpy2`。
+在仓库的 `oeis/A067599/prime-factorization-fixed-point/` 目录下可运行以下命令。第三条需要 Python 3.11 和 `gmpy2`。
 
 ```sh
 python3 -B check_examples.py
