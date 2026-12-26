@@ -7,3 +7,5 @@ Research notes on open mathematical questions. Each entry describes the question
 ## Index · 目录
 
 OEIS entries use the full sequence ID, including leading zeros. Erdős problems use `erdos/<number>/` with a subdirectory for each variant.
+
+- [A245211](A245211/) · Is 21 the only fixed point of this weighted divisor sum? · [English notes](A245211/EXPLORATION.md) · [中文复盘](A245211/复盘.md)
