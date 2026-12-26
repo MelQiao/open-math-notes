@@ -1,0 +1,9 @@
+# Open math notes
+
+Research notes on open mathematical questions. Each entry describes the question, what was tried, what was checked, and where the argument stops. A verified special case or a finite search can leave the original question open. See each entry for sources, assumptions, AI assistance and reproduction instructions.
+
+这里保存未解问题的探索记录。各题单独说明已有工作、局部结论、失败尝试和验证范围。题目状态以各篇注明的核查时间为准。
+
+## Index · 目录
+
+OEIS entries use the full sequence ID, including leading zeros. Erdős problems use `erdos/<number>/` with a subdirectory for each variant.
